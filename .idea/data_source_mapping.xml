@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/c111a628-b06e-479e-95a3-36b844b8382c/console.sql" value="c111a628-b06e-479e-95a3-36b844b8382c" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/c111a628-b06e-479e-95a3-36b844b8382c/console_1.sql" value="c111a628-b06e-479e-95a3-36b844b8382c" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/c111a628-b06e-479e-95a3-36b844b8382c/console_2.sql" value="c111a628-b06e-479e-95a3-36b844b8382c" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/c111a628-b06e-479e-95a3-36b844b8382c/console_3.sql" value="c111a628-b06e-479e-95a3-36b844b8382c" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/c111a628-b06e-479e-95a3-36b844b8382c/console_4.sql" value="c111a628-b06e-479e-95a3-36b844b8382c" />
+    <file url="file://$USER_HOME$/Documents/Django/Ultimate-Django-Series/seed.sql" value="c111a628-b06e-479e-95a3-36b844b8382c" />
+    <file url="file://$USER_HOME$/Documents/Django/data/store_customer.sql" value="c111a628-b06e-479e-95a3-36b844b8382c" />
+    <file url="file://$USER_HOME$/Downloads/categories.sql" value="c111a628-b06e-479e-95a3-36b844b8382c" />
+  </component>
+</project>
